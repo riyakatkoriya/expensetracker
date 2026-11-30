@@ -1,6 +1,6 @@
 .expense-items {
     width: 100%;
-    min-width: 100vh;
+    min-height: calc(100vh - 70px);
     padding: 40px 4% 60px;
     box-sizing: border-box;
     background-color: #f4f6f8;

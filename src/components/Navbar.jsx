@@ -3,6 +3,8 @@ import{FaMoon, FaSun} from 'react-icons/fa6';
 import'../styles/Navbar.css';
 import { NavLink, useNavigate } from 'react-router-dom';   
 import { useTheme } from '../context/ThemeContext';
+import { toast } from 'react-toastify';
+
 
 
 export default function Navbar(){
@@ -13,10 +15,12 @@ export default function Navbar(){
     const logout = () => {
         localStorage.removeItem('user');
         navigate('/login');
+                toast.success("User Logout successFully!");
+
     };
     
     return(
-        <div className="main-container">
+        <div className={`main-container ${theme}`}>
             <div className="nav-container">
                 <div>
                     <h1>Expense Tracker</h1>
@@ -47,9 +51,9 @@ export default function Navbar(){
                         </button>
 
 
-                        <a href=""className="logout-btn" onClick={logout}>
+                        <button href=""className="logout-btn" onClick={logout}>
                             logout
-                        </a>
+                        </button>
                         </div>
             </div>
                 

@@ -1,26 +1,28 @@
-/*Page layout */
+
+/* Page layout */
 .expense-details {
     max-width: 700px;
     margin: 50px auto;
     padding: 0 15px;
     font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    color: #2b2a2a;
 }
 
-/*Title */
+/* Title */
 .expense-details h1 {
     text-align: center;
     margin-bottom: 25px;
-    color: #2B2A2A;
+    color: #ffffff;
     font-size: 28px;
     font-weight: 600;
 }
 
 /* Card */
 .details-card {
-    background: linear-gradient(145deg, #ffffff, #f4f6fb);
+    background: #ffffff;
     padding: 30px;
     border-radius: 14px;
-    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.08);
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.12);
     border-left: 6px solid #5A7ACD;
 }
 
@@ -31,8 +33,8 @@
     font-size: 16px;
     padding: 12px 0;
     margin: 0;
-    border-bottom: 1px solid #eaeaea;
-    color: #333;
+    border-bottom: 1px solid #e5e7eb;
+    color: #2b2a2a;
 }
 
 .details-card p:last-child {
@@ -45,9 +47,9 @@
     font-weight: 600;
 }
 
-/* Value hightlight */
+/* Value highlight */
 .details-card span {
-    color: #2B2A2A;
+    color: #ffffff;
     font-weight: 500;
 }
 
@@ -55,7 +57,7 @@
 .btn-back {
     display: block;
     margin: 30px auto 0;
-    background: linear-gradient(135, #5A7ACD, #7B9BFF);
+    background: linear-gradient(135deg, #5A7ACD, #7B9BFF);
     color: #ffffff;
     border: none;
     padding: 12px 24px;
@@ -69,4 +71,27 @@
 .btn-back:hover {
     transform: translateY(-2px);
     box-shadow: 0 6px 15px rgba(90, 122, 205, 0.4);
+}
+
+
+.expense-details.dark {
+    color: #ffffff;
+}
+
+.expense-details.dark h1 {
+    color: #ffffff;
+}
+
+.expense-details.dark .details-card {
+    background: #374151;
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.35);
+}
+
+.expense-details.dark .details-card p {
+    border-bottom-color: #4b5563;
+    color: #ffffff;
+}
+
+.expense-details.dark .details-card strong {
+    color: #9fb4f5;
 }

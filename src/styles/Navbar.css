@@ -101,3 +101,8 @@
     background-color: #ffffff;
     color: #2B2A2A;
 }
+
+.main-container.dark {
+    background-color: #111827;
+    border-bottom: 1px solid #374151;
+}

@@ -1,4 +1,5 @@
-/* Overlay */
+
+/* Overlay - Background same રાખ્યું છે */
 .modal {
     position: fixed;
     top: 0;
@@ -17,62 +18,102 @@
     transform: translate(-50%, -50%);
     width: 90%;
     max-width: 420px;
+
     background-color: #ffffff;
+    color: #2b2a2a;
+
     padding: 25px;
     border-radius: 12px;
     z-index: 1001;
     box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
 }
 
+/* Dark Modal */
 .from-box.dark {
-    background-color: #374151;
+    background-color: #1f2937;
+    color: #ffffff;
 }
 
-/*Title */
+/* Title */
 .from-box h1 {
     text-align: center;
     margin-bottom: 20px;
     font-size: 22px;
-    color: #333;
-}
-
-.from-box.dark h1,
-.from-box.dark label {
     color: #ffffff;
 }
 
-/* Inputs & select */
+.from-box.light h1,
+.from-box.light label {
+    color: #2b2a2a;
+}
+
+.from-box.light input,
+.from-box.light select {
+    background-color: #ffffff;
+    color: #2b2a2a;
+    border-color: #d1d5db;
+}
+
+.from-box.light input::placeholder {
+    color: #6b7280;
+}
+
+.from-box.light input[type="date"] {
+    color-scheme: light;
+}
+
+.from-box.light select option {
+    background-color: #ffffff;
+    color: #2b2a2a;
+}
+
+/* Labels */
+.from-box label {
+    margin-top: 15px;
+    display: block;
+    font-size: 14px;
+    color: #ffffff;
+}
+
+/* Inputs & Select */
 .from-box input,
 .from-box select {
     width: 100%;
     margin-top: 15px;
     padding: 12px 14px;
     border-radius: 8px;
-    border: 1px solid #dcdcdc;
+
+    background-color: #374151;
+    color: #ffffff;
+
+    border: 1px solid #6b7280;
     font-size: 14px;
+
     transition: border 0.3s, box-shadow 0.3s;
 }
 
-.form-box input:focus,
-.form-box select:focus {
+/* Input Focus */
+.from-box input:focus,
+.from-box select:focus {
     outline: none;
     border-color: #6c63ff;
     box-shadow: 0 0 0 2px rgba(108, 99, 255, 0.2);
 }
 
-.form-box.dark input,
-.form-box.dark select {
-    background-color: #4b5563;
-    color: #ffffff;
-    border-color: #6b7280;
+/* Placeholder */
+.from-box input::placeholder {
+    color: #d1d5db;
 }
 
-/* Label */
-.form-box label {
-    margin-top: 15px;
-    display: block;
-    font-size: 14px;
-    color: #555;
+/* Date Input Calendar Icon */
+.from-box input[type="date"] {
+    color-scheme: dark;
+}
+
+/* Select Options */
+.from-box select option {
+    background-color: #374151;
+    color: #ffffff;
 }
 
 /* Buttons Container */
@@ -116,5 +157,3 @@
 .modal-btn .cancel:hover {
     background-color: #6b7280;
 }
-
-

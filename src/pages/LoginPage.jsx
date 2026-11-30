@@ -3,9 +3,12 @@ import "../styles/LoginPage.css"
 import { useNavigate } from "react-router-dom";
 import logo from "../assets/image new.png"
 import { FaWallet } from "react-icons/fa6";
+import { useTheme } from "../context/ThemeContext";
+import { toast } from "react-toastify";
 
 function LoginPage() {
     const navigate = useNavigate();
+    const { theme } = useTheme();
 
     const  [formData, setFormData] = useState({
         name: "",
@@ -44,10 +47,13 @@ function LoginPage() {
         }
 
         localStorage.setItem("user", JSON.stringify(formData));
+        toast.success("User Login  successFully!");
+        
+
         navigate("/");
     };
   return (
-    <div className="login-page">
+    <div className={`login-page ${theme}`}>
         {/* LEFT SECTION */}
         <div className="login-left">
             <img src={logo} alt="Logo"/>

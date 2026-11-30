@@ -1,5 +1,6 @@
 
 import '../styles/ConfirmationModal.css'
+import { useTheme } from "../context/ThemeContext";
 
 function ConfirmationModal({
     title = "Confirm Action",
@@ -9,8 +10,10 @@ function ConfirmationModal({
     onConfirm,
     onCancel,
 }) {
+  const { theme } = useTheme();
+
   return (
-    <div className="confirmation-overlay" onClick={onCancel}>
+    <div className={`confirmation-overlay ${theme}`} onClick={onCancel}>
         <div
             className="confirmation-modal"
             role="dialog"

@@ -66,3 +66,13 @@
 .confirmation-delete:hover {
     background: #b91c1c;
 }
+
+.confirmation-overlay.dark .confirmation-modal {
+    background: #374151;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.45);
+}
+
+.confirmation-overlay.dark .confirmation-modal h2,
+.confirmation-overlay.dark .confirmation-modal p {
+    color: #ffffff;
+}
