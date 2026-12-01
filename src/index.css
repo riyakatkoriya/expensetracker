@@ -21,3 +21,8 @@ html[data-theme="dark"] body {
   background: #1f2937;
   color: #ffffff;
 }
+
+input::placeholder {
+  color: white;
+  opacity: 1;
+}

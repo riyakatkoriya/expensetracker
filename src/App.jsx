@@ -18,7 +18,7 @@ function App() {
     {path:'/expense-items',element:<ExpenseItemspage/>},
     {path:'/expenseDetails/:id',element:<ExpenseDetails/>},
     
-  ],
+  ],                                                
 },
 
     { path: "/login", element: <LoginPage />},
